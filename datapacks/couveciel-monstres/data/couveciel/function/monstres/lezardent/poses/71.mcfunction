@@ -1,0 +1,13 @@
+# Lézardent, animation « pounce_air », pose 7
+scoreboard players set @s moteur.pose 72
+scoreboard players add @s moteur.suite 1
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-1.51488f,1.3667f],left_rotation:[0.0287f,0f,0f,0.9996f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os15] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-1.52198f,-1.4274f],left_rotation:[-0.2268f,0f,0f,0.9739f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os16] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-1.93818f,-1.828f],left_rotation:[-0.4557f,0f,0f,0.8901f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os17] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.3125f,-1.56568f,-0.4781f],left_rotation:[0.1305f,-0.1101f,-0.2965f,0.9397f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os18] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.3125f,-1.63108f,-0.5346f],left_rotation:[0.9137f,-0.2779f,-0.1509f,0.2552f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.3125f,-1.54808f,-0.5167f],left_rotation:[-0.4187f,0f,0f,0.9081f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os21] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.3125f,-1.56568f,-0.4781f],left_rotation:[0.1305f,-0.1101f,-0.2965f,0.9397f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os22] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.3125f,-1.63108f,-0.5346f],left_rotation:[0.9137f,-0.2779f,-0.1509f,0.2552f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os23] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.3125f,-1.54808f,-0.5167f],left_rotation:[-0.4187f,0f,0f,0.9081f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+function couveciel:monstres/lezardent/saut/air

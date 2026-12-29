@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Journal du stagiaire"
+                },
+                "author": "Chapardœuf numéro 12",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Jour 1 : on m'a donné une feuille. « Saute du nid avec. » Très drôle."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Jour 2 : ce n'était pas une blague."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Jour 3 : j'ai couvé un œuf par erreur. Il m'appelle maman.\n\nJe ne rends pas la hotte."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

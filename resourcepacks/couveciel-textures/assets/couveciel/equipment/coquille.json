@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "couveciel:coquille"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "couveciel:coquille"
+      }
+    ]
+  }
+}

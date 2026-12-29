@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Griffaile, mode d'emploi"
+                },
+                "author": "Trouvé dans une hotte",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "À huit pas du nid : elle dort.\n\nÀ sept pas : elle ne dort plus."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Un cercle rouge par terre, c'est elle qui vise.\n\nNe reste pas au milieu pour vérifier."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Quand elle touche le sol, elle est sonnée un instant. C'est là qu'il faut être courageux.\n\nPas avant."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

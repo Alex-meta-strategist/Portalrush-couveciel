@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Toutes les 7 s, une rafale soulève les ennemis autour de la cible et te protège un instant",
+        "color": "gray",
+        "italic": false
+      }
+    ],
+    "minecraft:custom_data": {
+      "arme": "couveciel:bec_couple",
+      "affinites": {}
+    }
+  }
+}

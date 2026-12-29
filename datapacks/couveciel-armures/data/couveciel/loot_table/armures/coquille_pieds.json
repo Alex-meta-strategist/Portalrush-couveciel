@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_boots",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "couveciel:armures/coquille_pieds",
+              "minecraft:item_name": {
+                "text": "Bottes de Coquille",
+                "color": "#ff8fa8"
+              },
+              "minecraft:lore": [
+                {
+                  "text": "Solide, légère, et déjà un peu fêlée",
+                  "color": "gray",
+                  "italic": false
+                },
+                {
+                  "text": "Peu commun, niveau 1",
+                  "color": "#f2e35c",
+                  "italic": false
+                },
+                [
+                  "",
+                  {
+                    "text": "",
+                    "font": "affinites:icones",
+                    "color": "white",
+                    "italic": false
+                  },
+                  {
+                    "text": " +4 Sift",
+                    "color": "#ff8fa8",
+                    "italic": false
+                  }
+                ]
+              ],
+              "minecraft:custom_data": {
+                "armure": "couveciel:coquille",
+                "affinites": {
+                  "sift": 4
+                }
+              },
+              "minecraft:rarity": "uncommon",
+              "minecraft:equippable": {
+                "slot": "feet",
+                "asset_id": "couveciel:coquille",
+                "equip_sound": "minecraft:item.armor.equip_iron"
+              },
+              "minecraft:enchantment_glint_override": false,
+              "minecraft:enchantments": {
+                "minecraft:protection": 1,
+                "minecraft:unbreaking": 2,
+                "minecraft:feather_falling": 3
+              },
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:armor",
+                  "amount": 2,
+                  "operation": "add_value",
+                  "id": "minecraft:armor.boots",
+                  "slot": "feet"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

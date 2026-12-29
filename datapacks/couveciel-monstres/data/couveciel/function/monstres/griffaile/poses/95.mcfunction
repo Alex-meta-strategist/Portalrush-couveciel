@@ -1,0 +1,10 @@
+# Griffaile, animation « pounce_land », pose 4
+scoreboard players set @s moteur.pose 96
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-1.37313f,-0.8873f],left_rotation:[-0.5517f,0f,0f,0.834f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.5801f,-0.83093f,-0.1557f],left_rotation:[-0.1823f,0.0875f,0.4729f,0.8576f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.8984f,-1.72053f,0.4465f],left_rotation:[-0.1469f,0.1286f,0.6802f,0.7065f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.9474f,-2.89993f,0.9094f],left_rotation:[-0.1147f,0.157f,0.7936f,0.5765f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.5801f,-0.83093f,-0.1557f],left_rotation:[-0.1823f,-0.0875f,-0.4729f,0.8576f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.9039f,-1.75943f,0.4633f],left_rotation:[-0.1469f,-0.1286f,-0.6802f,0.7065f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.9474f,-2.89993f,0.9094f],left_rotation:[-0.1147f,-0.157f,-0.7936f,0.5765f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

@@ -1,0 +1,9 @@
+# Chapardœuf, animation « gourdin », pose 4
+scoreboard players set @s moteur.pose 39
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.3165f,-0.62221f,-0.3755f],left_rotation:[-0.9613f,-0.0846f,-0.2559f,0.0564f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.2718f,-0.25551f,-0.5492f],left_rotation:[-0.8656f,0.0518f,-0.2645f,-0.4219f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.0731f,-0.55381f,-0.8461f],left_rotation:[-0.8317f,0.0715f,-0.2598f,-0.4854f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.1755f,-0.88201f,0.5828f],left_rotation:[-0.7563f,-0.2938f,-0.0534f,0.5821f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.1432f,-0.67241f,0.9509f],left_rotation:[-0.8803f,-0.3026f,-0.1738f,0.3215f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.3022f,-0.95241f,-0.5438f],left_rotation:[-0.1049f,-0.2909f,0.0129f,0.9509f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

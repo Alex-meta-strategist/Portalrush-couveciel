@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Le grand monsieur"
+                },
+                "author": "Un Lézardent, à la griffe",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Il est couché là depuis toujours. Très calme. Très blanc."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "On lui raconte nos journées. Il écoute bien.\n\nLe petit dit qu'il est mort. Le petit n'a aucune éducation."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

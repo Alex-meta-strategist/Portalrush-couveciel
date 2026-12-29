@@ -1,0 +1,10 @@
+# Griffaile, animation « bec », pose 9
+scoreboard players set @s moteur.pose 10
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-1.3353f,2.1008f],left_rotation:[0.267f,0f,0f,0.9637f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.7507f,-0.6018f,0.2204f],left_rotation:[0.073f,0.0033f,-0.0661f,0.9951f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.7418f,-0.527f,0.4259f],left_rotation:[0.0732f,0.005f,-0.0995f,0.9923f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-2.7495f,-0.2432f,0.4148f],left_rotation:[0.0733f,0.0063f,-0.1232f,0.9897f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.7507f,-0.6018f,0.2204f],left_rotation:[0.073f,-0.0033f,0.0661f,0.9951f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.7767f,-0.5198f,0.4266f],left_rotation:[0.0732f,-0.005f,0.0995f,0.9923f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[2.7495f,-0.2432f,0.4148f],left_rotation:[0.0733f,-0.0063f,0.1232f,0.9897f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

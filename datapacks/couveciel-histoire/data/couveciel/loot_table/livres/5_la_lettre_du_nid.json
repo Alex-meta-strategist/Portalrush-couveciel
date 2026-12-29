@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "La lettre du nid"
+                },
+                "author": "P. et P.",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Chers voisins,\n\nCela fait deux cents ans que nous couvons ensemble. Un seul de nous vole à la fois : quelqu'un doit garder les petits."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Si vous faites du mal à l'un, l'autre le prendra très mal.\n\nMerci de laisser les œufs où ils sont."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "P.-S. : le plus gros des quatre n'est pas un œuf. C'est tonton. N'en parlez pas."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

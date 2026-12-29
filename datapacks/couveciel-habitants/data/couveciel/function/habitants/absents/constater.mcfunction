@@ -1,0 +1,47 @@
+# ... sauf si son habitant répond présent. Au 4e soupçon, il est déclaré vaincu.
+execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=couveciel.habitant,tag=!couveciel.v2,scores={moteur.mort=0}] at @s run function gardes:quitter
+execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=couveciel.habitant] run function couveciel:habitants/absents/present
+execute if score #p0 couveciel.absent matches 4.. if score #p0 couveciel.etat matches 1 run scoreboard players set #p0 couveciel.etat 2
+execute if score #p1 couveciel.absent matches 4.. if score #p1 couveciel.etat matches 1 run scoreboard players set #p1 couveciel.etat 2
+execute if score #p2 couveciel.absent matches 4.. if score #p2 couveciel.etat matches 1 run scoreboard players set #p2 couveciel.etat 2
+execute if score #p3 couveciel.absent matches 4.. if score #p3 couveciel.etat matches 1 run scoreboard players set #p3 couveciel.etat 2
+execute if score #p4 couveciel.absent matches 4.. if score #p4 couveciel.etat matches 1 run scoreboard players set #p4 couveciel.etat 2
+execute if score #p5 couveciel.absent matches 4.. if score #p5 couveciel.etat matches 1 run scoreboard players set #p5 couveciel.etat 2
+execute if score #p6 couveciel.absent matches 4.. if score #p6 couveciel.etat matches 1 run scoreboard players set #p6 couveciel.etat 2
+execute if score #p7 couveciel.absent matches 4.. if score #p7 couveciel.etat matches 1 run scoreboard players set #p7 couveciel.etat 2
+execute if score #p8 couveciel.absent matches 4.. if score #p8 couveciel.etat matches 1 run scoreboard players set #p8 couveciel.etat 2
+execute if score #p9 couveciel.absent matches 4.. if score #p9 couveciel.etat matches 1 run scoreboard players set #p9 couveciel.etat 2
+execute if score #p10 couveciel.absent matches 4.. if score #p10 couveciel.etat matches 1 run scoreboard players set #p10 couveciel.etat 2
+execute if score #p11 couveciel.absent matches 4.. if score #p11 couveciel.etat matches 1 run scoreboard players set #p11 couveciel.etat 2
+execute if score #p12 couveciel.absent matches 4.. if score #p12 couveciel.etat matches 1 run scoreboard players set #p12 couveciel.etat 2
+execute if score #p13 couveciel.absent matches 4.. if score #p13 couveciel.etat matches 1 run scoreboard players set #p13 couveciel.etat 2
+execute if score #p14 couveciel.absent matches 4.. if score #p14 couveciel.etat matches 1 run scoreboard players set #p14 couveciel.etat 2
+execute if score #p15 couveciel.absent matches 4.. if score #p15 couveciel.etat matches 1 run scoreboard players set #p15 couveciel.etat 2
+execute if score #p16 couveciel.absent matches 4.. if score #p16 couveciel.etat matches 1 run scoreboard players set #p16 couveciel.etat 2
+execute if score #p17 couveciel.absent matches 4.. if score #p17 couveciel.etat matches 1 run scoreboard players set #p17 couveciel.etat 2
+execute if score #p18 couveciel.absent matches 4.. if score #p18 couveciel.etat matches 1 run scoreboard players set #p18 couveciel.etat 2
+execute if score #p19 couveciel.absent matches 4.. if score #p19 couveciel.etat matches 1 run scoreboard players set #p19 couveciel.etat 2
+execute if score #p20 couveciel.absent matches 4.. if score #p20 couveciel.etat matches 1 run scoreboard players set #p20 couveciel.etat 2
+execute if score #p21 couveciel.absent matches 4.. if score #p21 couveciel.etat matches 1 run scoreboard players set #p21 couveciel.etat 2
+execute if score #p22 couveciel.absent matches 4.. if score #p22 couveciel.etat matches 1 run scoreboard players set #p22 couveciel.etat 2
+execute if score #p23 couveciel.absent matches 4.. if score #p23 couveciel.etat matches 1 run scoreboard players set #p23 couveciel.etat 2
+execute if score #p24 couveciel.absent matches 4.. if score #p24 couveciel.etat matches 1 run scoreboard players set #p24 couveciel.etat 2
+execute if score #p25 couveciel.absent matches 4.. if score #p25 couveciel.etat matches 1 run scoreboard players set #p25 couveciel.etat 2
+execute if score #p26 couveciel.absent matches 4.. if score #p26 couveciel.etat matches 1 run scoreboard players set #p26 couveciel.etat 2
+execute if score #p27 couveciel.absent matches 4.. if score #p27 couveciel.etat matches 1 run scoreboard players set #p27 couveciel.etat 2
+execute if score #p28 couveciel.absent matches 4.. if score #p28 couveciel.etat matches 1 run scoreboard players set #p28 couveciel.etat 2
+execute if score #p29 couveciel.absent matches 4.. if score #p29 couveciel.etat matches 1 run scoreboard players set #p29 couveciel.etat 2
+execute if score #p30 couveciel.absent matches 4.. if score #p30 couveciel.etat matches 1 run scoreboard players set #p30 couveciel.etat 2
+execute if score #p31 couveciel.absent matches 4.. if score #p31 couveciel.etat matches 1 run scoreboard players set #p31 couveciel.etat 2
+execute if score #p32 couveciel.absent matches 4.. if score #p32 couveciel.etat matches 1 run scoreboard players set #p32 couveciel.etat 2
+execute if score #p33 couveciel.absent matches 4.. if score #p33 couveciel.etat matches 1 run scoreboard players set #p33 couveciel.etat 2
+execute if score #p34 couveciel.absent matches 4.. if score #p34 couveciel.etat matches 1 run scoreboard players set #p34 couveciel.etat 2
+execute if score #p35 couveciel.absent matches 4.. if score #p35 couveciel.etat matches 1 run scoreboard players set #p35 couveciel.etat 2
+execute if score #p36 couveciel.absent matches 4.. if score #p36 couveciel.etat matches 1 run scoreboard players set #p36 couveciel.etat 2
+execute if score #p37 couveciel.absent matches 4.. if score #p37 couveciel.etat matches 1 run scoreboard players set #p37 couveciel.etat 2
+execute if score #p38 couveciel.absent matches 4.. if score #p38 couveciel.etat matches 1 run scoreboard players set #p38 couveciel.etat 2
+execute if score #p39 couveciel.absent matches 4.. if score #p39 couveciel.etat matches 1 run scoreboard players set #p39 couveciel.etat 2
+execute if score #p40 couveciel.absent matches 4.. if score #p40 couveciel.etat matches 1 run scoreboard players set #p40 couveciel.etat 2
+execute if score #p41 couveciel.absent matches 4.. if score #p41 couveciel.etat matches 1 run scoreboard players set #p41 couveciel.etat 2
+execute if score #p42 couveciel.absent matches 4.. if score #p42 couveciel.etat matches 1 run scoreboard players set #p42 couveciel.etat 2
+execute if score #p43 couveciel.absent matches 4.. if score #p43 couveciel.etat matches 1 run scoreboard players set #p43 couveciel.etat 2

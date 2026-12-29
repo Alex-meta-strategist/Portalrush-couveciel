@@ -1,0 +1,1008 @@
+{
+  "monstres": {
+    "griffaile": {
+      "nom": "Griffaile",
+      "couleur": "gold",
+      "corps": "husk",
+      "echelle": 1.2,
+      "vie": 76,
+      "armure": 8,
+      "affinites": {
+        "sift": 12
+      },
+      "vitesse": 0.3,
+      "vue": 36,
+      "stabilite": 0.3,
+      "garde": {
+        "reveil": 8,
+        "pas": 0.22
+      },
+      "distances": {
+        "arret": 2.0,
+        "proche": 2.9,
+        "moyen": 5,
+        "loin": 22
+      },
+      "sons": {
+        "repos": [
+          "entity.parrot.ambient",
+          0.9,
+          0.5
+        ],
+        "blesse": [
+          "entity.phantom.hurt",
+          1,
+          0.8
+        ],
+        "mort": [
+          "entity.phantom.death",
+          1.1,
+          0.7
+        ]
+      },
+      "attaques": {
+        "bec": {
+          "vise": 7,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.parrot.imitate.phantom",
+                  0.8,
+                  0.7
+                ]
+              }
+            ],
+            "11": [
+              {
+                "frappe": [
+                  "^ ^.9 ^1.9",
+                  1.7,
+                  2.6
+                ]
+              },
+              {
+                "son": [
+                  "entity.phantom.bite",
+                  1,
+                  0.9
+                ]
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ]
+        },
+        "serres": {
+          "vise": 7,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.phantom.flap",
+                  1,
+                  0.8
+                ]
+              }
+            ],
+            "11": [
+              {
+                "frappe": [
+                  "^ ^.9 ^1.8",
+                  1.8,
+                  3
+                ]
+              },
+              {
+                "son": [
+                  "entity.player.attack.sweep",
+                  0.9,
+                  1.1
+                ]
+              }
+            ]
+          },
+          "repos": [
+            22,
+            36
+          ]
+        },
+        "cri": {
+          "vise": 12,
+          "coups": {
+            "12": [
+              {
+                "son": [
+                  "entity.phantom.swoop",
+                  1.6,
+                  0.7
+                ]
+              }
+            ],
+            "20": [
+              {
+                "pouvoir": "partir"
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ],
+          "pause_pouvoir": 230
+        },
+        "spawn": {
+          "vise": 0,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.phantom.flap",
+                  1,
+                  0.7
+                ]
+              }
+            ]
+          },
+          "repos": [
+            4,
+            10
+          ]
+        }
+      },
+      "choix": [
+        {
+          "quand": "pouvoir",
+          "action": "cri"
+        },
+        {
+          "quand": "proche",
+          "chance": 55,
+          "action": "bec"
+        },
+        {
+          "quand": "proche",
+          "action": "serres"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "feather",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "objet": "phantom_membrane",
+          "min": 1,
+          "max": 1,
+          "chance": 0.3
+        },
+        {
+          "objet": "emerald",
+          "min": 1,
+          "max": 2,
+          "chance": 0.35
+        }
+      ]
+    },
+    "lezardent": {
+      "nom": "Lézardent",
+      "couleur": "green",
+      "corps": "husk",
+      "echelle": 0.95,
+      "vie": 68,
+      "armure": 6,
+      "affinites": {
+        "sift": 8
+      },
+      "vitesse": 0.31,
+      "vue": 34,
+      "stabilite": 0.1,
+      "garde": {
+        "reveil": 13,
+        "pas": 0.24
+      },
+      "distances": {
+        "arret": 1.6,
+        "proche": 2.3,
+        "moyen": 4,
+        "loin": 11
+      },
+      "sons": {
+        "repos": [
+          "entity.fox.sniff",
+          0.9,
+          0.7
+        ],
+        "blesse": [
+          "entity.turtle.hurt",
+          1,
+          1.3
+        ],
+        "mort": [
+          "entity.turtle.death",
+          1.1,
+          1.1
+        ]
+      },
+      "attaques": {
+        "bite": {
+          "vise": 5,
+          "coups": {
+            "7": [
+              {
+                "frappe": [
+                  "^ ^.6 ^1.3",
+                  1.5,
+                  2.2
+                ]
+              },
+              {
+                "son": [
+                  "entity.fox.bite",
+                  0.9,
+                  0.9
+                ]
+              }
+            ]
+          },
+          "repos": [
+            18,
+            30
+          ]
+        },
+        "fouet": {
+          "vise": 5,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.fox.aggro",
+                  0.8,
+                  0.8
+                ]
+              }
+            ],
+            "10": [
+              {
+                "frappe": [
+                  "^ ^.5 ^1",
+                  2,
+                  2.4
+                ]
+              },
+              {
+                "son": [
+                  "entity.player.attack.sweep",
+                  0.9,
+                  0.9
+                ]
+              }
+            ]
+          },
+          "repos": [
+            20,
+            32
+          ]
+        },
+        "menace": {
+          "vise": 14,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.fox.screech",
+                  0.9,
+                  0.6
+                ]
+              }
+            ]
+          },
+          "repos": [
+            8,
+            18
+          ],
+          "pause_pouvoir": 260
+        }
+      },
+      "saut": {
+        "cri": [
+          "entity.fox.aggro",
+          1.2,
+          0.7
+        ],
+        "morsure": [
+          {
+            "frappe": [
+              "^ ^.6 ^1.2",
+              1.7,
+              3
+            ]
+          },
+          {
+            "son": [
+              "entity.fox.bite",
+              1.1,
+              0.8
+            ]
+          }
+        ],
+        "choc": [
+          {
+            "son": [
+              "block.grass.step",
+              1,
+              0.8
+            ]
+          },
+          {
+            "particules": [
+              "block{block_state:\"minecraft:moss_block\"}",
+              "~ ~.1 ~",
+              ".4 .1 .4",
+              0.1,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "quand": "saut",
+          "chance": 60,
+          "action": "pounce"
+        },
+        {
+          "quand": "proche",
+          "chance": 55,
+          "action": "bite"
+        },
+        {
+          "quand": "proche",
+          "action": "fouet"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "leather",
+          "min": 1,
+          "max": 2
+        },
+        {
+          "objet": "bone",
+          "min": 1,
+          "max": 3,
+          "chance": 0.5
+        },
+        {
+          "objet": "iron_nugget",
+          "min": 2,
+          "max": 6,
+          "chance": 0.5
+        }
+      ]
+    },
+    "chapardoeuf": {
+      "nom": "Chapardœuf",
+      "couleur": "yellow",
+      "corps": "husk",
+      "echelle": 1.0,
+      "vie": 72,
+      "armure": 8,
+      "affinites": {
+        "sift": 8
+      },
+      "vitesse": 0.28,
+      "vue": 38,
+      "stabilite": 0.2,
+      "garde": {
+        "reveil": 18,
+        "pas": 0.2
+      },
+      "distances": {
+        "arret": 2.0,
+        "proche": 2.6,
+        "moyen": 5,
+        "loin": 17
+      },
+      "sons": {
+        "repos": [
+          "entity.pillager.ambient",
+          0.9,
+          1.3
+        ],
+        "blesse": [
+          "entity.pillager.hurt",
+          1,
+          1.3
+        ],
+        "mort": [
+          "entity.pillager.death",
+          1,
+          1.3
+        ]
+      },
+      "attaques": {
+        "gourdin": {
+          "vise": 6,
+          "coups": {
+            "9": [
+              {
+                "frappe": [
+                  "^ ^.9 ^1.5",
+                  1.6,
+                  2.7
+                ]
+              },
+              {
+                "son": [
+                  "entity.player.attack.strong",
+                  1,
+                  0.7
+                ]
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ]
+        },
+        "fronde": {
+          "vise": 10,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.fishing_bobber.throw",
+                  1,
+                  0.6
+                ]
+              }
+            ],
+            "12": [
+              {
+                "pouvoir": "lancer"
+              },
+              {
+                "son": [
+                  "entity.egg.throw",
+                  1.2,
+                  0.6
+                ]
+              }
+            ]
+          },
+          "repos": [
+            46,
+            72
+          ]
+        },
+        "ramasse": {
+          "vise": 0,
+          "coups": {
+            "14": [
+              {
+                "pouvoir": "prendre"
+              }
+            ]
+          },
+          "repos": [
+            10,
+            16
+          ]
+        },
+        "spawn": {
+          "vise": 0,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.pillager.celebrate",
+                  0.9,
+                  1.4
+                ]
+              }
+            ]
+          },
+          "repos": [
+            4,
+            10
+          ]
+        }
+      },
+      "choix": [
+        {
+          "quand": "proche",
+          "action": "gourdin"
+        },
+        {
+          "quand": "loin",
+          "chance": 60,
+          "action": "fronde"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "egg",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "objet": "gold_nugget",
+          "min": 2,
+          "max": 6,
+          "chance": 0.6
+        },
+        {
+          "objet": "emerald",
+          "min": 1,
+          "max": 2,
+          "chance": 0.35
+        }
+      ]
+    },
+    "pteroi": {
+      "nom": "Ptéroi",
+      "couleur": "red",
+      "corps": "ravager",
+      "echelle": 1.5,
+      "vie": 480,
+      "armure": 26,
+      "affinites": {
+        "sift": 36
+      },
+      "vitesse": 0.27,
+      "vue": 60,
+      "stabilite": 1,
+      "chef": true,
+      "craint_pas_le_feu": true,
+      "garde": {
+        "reveil": 17,
+        "pas": 0.18
+      },
+      "distances": {
+        "arret": 3.6,
+        "proche": 5,
+        "moyen": 8.5,
+        "loin": 40
+      },
+      "sons": {
+        "repos": [
+          "entity.phantom.ambient",
+          1.8,
+          0.5
+        ],
+        "blesse": [
+          "entity.phantom.hurt",
+          1.5,
+          0.5
+        ],
+        "mort": [
+          "entity.ender_dragon.hurt",
+          1.6,
+          0.7
+        ]
+      },
+      "attaques": {
+        "bec": {
+          "vise": 7,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.parrot.imitate.phantom",
+                  1.6,
+                  0.4
+                ]
+              }
+            ],
+            "11": [
+              {
+                "frappe": [
+                  "^ ^1 ^3.6",
+                  2.2,
+                  5.4
+                ]
+              },
+              {
+                "son": [
+                  "entity.phantom.bite",
+                  1.8,
+                  0.5
+                ]
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ]
+        },
+        "serres": {
+          "vise": 7,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.phantom.flap",
+                  1.8,
+                  0.5
+                ]
+              }
+            ],
+            "11": [
+              {
+                "frappe": [
+                  "^ ^1 ^3.2",
+                  2.4,
+                  4.8
+                ]
+              },
+              {
+                "son": [
+                  "entity.player.attack.sweep",
+                  1.4,
+                  0.6
+                ]
+              }
+            ]
+          },
+          "repos": [
+            22,
+            36
+          ]
+        },
+        "rafale": {
+          "vise": 12,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.breeze.inhale",
+                  1.8,
+                  0.6
+                ]
+              }
+            ],
+            "16": [
+              {
+                "pouvoir": "souffler"
+              }
+            ],
+            "26": [
+              {
+                "pouvoir": "souffler"
+              }
+            ]
+          },
+          "repos": [
+            24,
+            40
+          ]
+        },
+        "cri": {
+          "vise": 12,
+          "coups": {
+            "12": [
+              {
+                "son": [
+                  "entity.ender_dragon.growl",
+                  1.5,
+                  1.5
+                ]
+              }
+            ],
+            "24": [
+              {
+                "pouvoir": "partir"
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ],
+          "pause_pouvoir": 4000
+        }
+      },
+      "choix": [
+        {
+          "quand": "pouvoir",
+          "action": "cri"
+        },
+        {
+          "quand": "proche",
+          "chance": 45,
+          "action": "bec"
+        },
+        {
+          "quand": "proche",
+          "chance": 80,
+          "action": "serres"
+        },
+        {
+          "quand": "moyen",
+          "chance": 75,
+          "action": "rafale"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "golden_apple",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "objet": "feather",
+          "min": 4,
+          "max": 9
+        },
+        {
+          "objet": "emerald",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "objet": "gold_ingot",
+          "min": 1,
+          "max": 3
+        }
+      ]
+    },
+    "ptereine": {
+      "nom": "Ptéreine",
+      "couleur": "gold",
+      "corps": "ravager",
+      "echelle": 1.5,
+      "vie": 480,
+      "armure": 26,
+      "affinites": {
+        "sift": 36
+      },
+      "vitesse": 0.27,
+      "vue": 60,
+      "stabilite": 1,
+      "chef": true,
+      "craint_pas_le_feu": true,
+      "garde": {
+        "reveil": 17,
+        "pas": 0.18
+      },
+      "distances": {
+        "arret": 3.6,
+        "proche": 5,
+        "moyen": 8.5,
+        "loin": 40
+      },
+      "sons": {
+        "repos": [
+          "entity.phantom.ambient",
+          1.8,
+          0.5
+        ],
+        "blesse": [
+          "entity.phantom.hurt",
+          1.5,
+          0.5
+        ],
+        "mort": [
+          "entity.ender_dragon.hurt",
+          1.6,
+          0.7
+        ]
+      },
+      "attaques": {
+        "bec": {
+          "vise": 7,
+          "coups": {
+            "2": [
+              {
+                "son": [
+                  "entity.parrot.imitate.phantom",
+                  1.6,
+                  0.4
+                ]
+              }
+            ],
+            "11": [
+              {
+                "frappe": [
+                  "^ ^1 ^3.6",
+                  2.2,
+                  5
+                ]
+              },
+              {
+                "son": [
+                  "entity.phantom.bite",
+                  1.8,
+                  0.5
+                ]
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ]
+        },
+        "serres": {
+          "vise": 7,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.phantom.flap",
+                  1.8,
+                  0.5
+                ]
+              }
+            ],
+            "11": [
+              {
+                "frappe": [
+                  "^ ^1 ^3.2",
+                  2.4,
+                  5.2
+                ]
+              },
+              {
+                "son": [
+                  "entity.player.attack.sweep",
+                  1.4,
+                  0.6
+                ]
+              }
+            ]
+          },
+          "repos": [
+            22,
+            36
+          ]
+        },
+        "rafale": {
+          "vise": 12,
+          "coups": {
+            "3": [
+              {
+                "son": [
+                  "entity.breeze.inhale",
+                  1.8,
+                  0.6
+                ]
+              }
+            ],
+            "16": [
+              {
+                "pouvoir": "souffler"
+              }
+            ],
+            "26": [
+              {
+                "pouvoir": "souffler"
+              }
+            ]
+          },
+          "repos": [
+            24,
+            40
+          ]
+        },
+        "cri": {
+          "vise": 12,
+          "coups": {
+            "12": [
+              {
+                "son": [
+                  "entity.ender_dragon.growl",
+                  1.5,
+                  1.5
+                ]
+              }
+            ],
+            "24": [
+              {
+                "pouvoir": "partir"
+              }
+            ]
+          },
+          "repos": [
+            20,
+            34
+          ],
+          "pause_pouvoir": 4000
+        }
+      },
+      "choix": [
+        {
+          "quand": "pouvoir",
+          "action": "cri"
+        },
+        {
+          "quand": "proche",
+          "chance": 45,
+          "action": "bec"
+        },
+        {
+          "quand": "proche",
+          "chance": 80,
+          "action": "serres"
+        },
+        {
+          "quand": "moyen",
+          "chance": 75,
+          "action": "rafale"
+        }
+      ],
+      "butin": [
+        {
+          "objet": "golden_apple",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "objet": "feather",
+          "min": 4,
+          "max": 9
+        },
+        {
+          "objet": "emerald",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "objet": "gold_ingot",
+          "min": 1,
+          "max": 3
+        }
+      ]
+    }
+  },
+  "charger": [
+    "scoreboard objectives add couveciel.monstres.var dummy",
+    "scoreboard players set #moins couveciel.monstres.var -1",
+    "scoreboard players set #2 couveciel.monstres.var 2",
+    "scoreboard players set #18 couveciel.monstres.var 18",
+    "scoreboard players set #360 couveciel.monstres.var 360",
+    "# en vol : temps écoulé, cap, sens du tour, point visé, point de départ ; œuf lancé : vol et vitesse ; voleur : temps",
+    "scoreboard objectives add couveciel.monstres.temps dummy",
+    "scoreboard objectives add couveciel.monstres.cap dummy",
+    "scoreboard objectives add couveciel.monstres.sens dummy",
+    "scoreboard objectives add couveciel.monstres.tx dummy",
+    "scoreboard objectives add couveciel.monstres.ty dummy",
+    "scoreboard objectives add couveciel.monstres.tz dummy",
+    "scoreboard objectives add couveciel.monstres.bx dummy",
+    "scoreboard objectives add couveciel.monstres.by dummy",
+    "scoreboard objectives add couveciel.monstres.bz dummy",
+    "scoreboard objectives add couveciel.monstres.vol dummy",
+    "scoreboard objectives add couveciel.monstres.vx dummy",
+    "scoreboard objectives add couveciel.monstres.vy dummy",
+    "scoreboard objectives add couveciel.monstres.vz dummy",
+    "scoreboard objectives add couveciel.monstres.pousse dummy",
+    "scoreboard objectives add couveciel.monstres.chute dummy"
+  ],
+  "tick": [
+    "# ceux qui volent, puis ceux qui se posent",
+    "execute as @e[type=minecraft:husk,tag=couveciel.vole] at @s run function couveciel:monstres/vol/tick",
+    "execute as @e[type=minecraft:ravager,tag=couveciel.vole] at @s run function couveciel:monstres/vol/tick",
+    "execute as @e[type=minecraft:husk,tag=couveciel.pose] at @s run function couveciel:monstres/vol/pose",
+    "execute as @e[type=minecraft:ravager,tag=couveciel.pose] at @s run function couveciel:monstres/vol/pose",
+    "# les œufs pourris des Chapardœufs",
+    "execute as @e[type=minecraft:item_display,tag=couveciel.pourri] at @s run function couveciel:monstres/pourri/tick",
+    "# le voleur pressé",
+    "execute as @e[type=minecraft:husk,tag=couveciel.voleur] at @s run function couveciel:monstres/voleur/tick",
+    "# les joueurs poussés par les ailes",
+    "execute as @a[scores={couveciel.monstres.pousse=1..}] at @s run function couveciel:monstres/couple/pousser",
+    "# les gros œufs des nids",
+    "execute as @e[type=minecraft:interaction,tag=couveciel.oeuf] if data entity @s interaction at @s run function couveciel:monstres/oeufs/clic",
+    "execute as @e[type=minecraft:interaction,tag=couveciel.oeuf] if data entity @s attack at @s run function couveciel:monstres/oeufs/clic",
+    "execute if score #q20 moteur.var matches 7 run function couveciel:monstres/oeufs/surveiller",
+    "# le couple",
+    "execute if score #q moteur.var matches 1 run function couveciel:monstres/couple/tour",
+    "# personne ne s'écrase en tombant des palmiers",
+    "execute if score #q moteur.var matches 3 as @a[tag=moteur.proie] run function couveciel:monstres/chute"
+  ]
+}

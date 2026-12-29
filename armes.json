@@ -1,0 +1,53 @@
+{
+  "serre_griffaile": {
+    "nom": "Serre de Griffaile",
+    "couleur": "gold",
+    "description": "Un coup sur quatre te rend léger : tu sautes haut et tu planes",
+    "objet": "iron_sword",
+    "degats": 4.7,
+    "coups_par_seconde": 1.6,
+    "usure": 900,
+    "pouvoir": true,
+    "rarete": "uncommon",
+    "affinite": "sift"
+  },
+  "queue_lezardent": {
+    "nom": "Queue de Lézardent",
+    "couleur": "green",
+    "description": "Un coup sur quatre fouette tout autour de la cible",
+    "objet": "iron_sword",
+    "degats": 5,
+    "coups_par_seconde": 1.6,
+    "usure": 1000,
+    "pouvoir": true,
+    "rarete": "uncommon",
+    "affinite": "sift"
+  },
+  "gourdin_crocs": {
+    "nom": "Gourdin à crocs",
+    "couleur": "yellow",
+    "description": "Un coup sur trois assomme et ralentit autour de la cible",
+    "objet": "iron_axe",
+    "degats": 9.3,
+    "coups_par_seconde": 0.85,
+    "usure": 1200,
+    "pouvoir": true,
+    "rarete": "rare",
+    "affinite": "sift"
+  },
+  "bec_couple": {
+    "nom": "Bec du couple",
+    "couleur": "gold",
+    "description": "Toutes les 7 s, une rafale soulève les ennemis autour de la cible et te protège un instant",
+    "objet": "iron_sword",
+    "degats": 5.4,
+    "coups_par_seconde": 1.5,
+    "usure": 2200,
+    "enchantements": {
+      "unbreaking": 3
+    },
+    "pouvoir": true,
+    "rarete": "epic",
+    "affinite": "sift"
+  }
+}

@@ -1,0 +1,13 @@
+# Griffaile, animation « cri », pose 11
+scoreboard players set @s moteur.pose 25
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.0041f,-0.48155f,0.0895f],left_rotation:[-0.2695f,-0.0137f,0.0486f,0.9617f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.0153f,-0.08665f,0.6011f],left_rotation:[-0.104f,0.085f,0.0063f,0.9909f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.9024f,-1.34295f,0.7781f],left_rotation:[-0.2367f,0.1672f,0.6091f,0.7382f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.0855f,-2.20855f,1.2863f],left_rotation:[-0.2218f,0.186f,0.6684f,0.6852f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.1276f,-1.00095f,0.1708f],left_rotation:[-0.5679f,-0.0288f,0.0415f,0.8216f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.1189f,-1.08885f,0.6519f],left_rotation:[-0.5679f,-0.0288f,0.0415f,0.8216f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0.5857f,-0.58165f,0.1306f],left_rotation:[-0.2525f,-0.1551f,-0.4015f,0.8666f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os13] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0.2211f,-0.96555f,0.1708f],left_rotation:[-0.5679f,-0.0288f,0.0415f,0.8216f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os14] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0.2298f,-1.05345f,0.6519f],left_rotation:[-0.5679f,-0.0288f,0.0415f,0.8216f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s rotated ~ 0 run function couveciel:monstres/griffaile/coup/cri_20

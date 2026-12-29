@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Un coup sur quatre te rend léger : tu sautes haut et tu planes",
+        "color": "gray",
+        "italic": false
+      }
+    ],
+    "minecraft:custom_data": {
+      "arme": "couveciel:serre_griffaile",
+      "affinites": {}
+    }
+  }
+}

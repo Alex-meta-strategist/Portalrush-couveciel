@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Un coup sur trois assomme et ralentit autour de la cible",
+        "color": "gray",
+        "italic": false
+      }
+    ],
+    "minecraft:custom_data": {
+      "arme": "couveciel:gourdin_crocs",
+      "affinites": {}
+    }
+  }
+}

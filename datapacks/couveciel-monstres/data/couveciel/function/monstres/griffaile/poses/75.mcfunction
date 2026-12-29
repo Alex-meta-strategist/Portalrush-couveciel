@@ -1,0 +1,10 @@
+# Griffaile, animation « idle », pose 22
+scoreboard players set @s moteur.pose 76
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0.0461f,-0.99864f,-1.0315f],left_rotation:[-0.1187f,-0.0042f,0.0249f,0.9926f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.7284f,-0.50054f,-0.1582f],left_rotation:[-0.1212f,-0.0126f,-0.0497f,0.9913f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.661f,-0.22894f,-0.0328f],left_rotation:[-0.1157f,-0.0383f,-0.2605f,0.9578f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-2.4097f,0.40586f,-0.2461f],left_rotation:[-0.1067f,-0.0591f,-0.4334f,0.8929f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.7608f,-0.42034f,-0.1582f],left_rotation:[-0.1218f,0.0061f,0.103f,0.9872f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.6859f,-0.03024f,-0.0374f],left_rotation:[-0.1176f,0.032f,0.3117f,0.9423f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[2.3351f,0.66226f,-0.2461f],left_rotation:[-0.1096f,0.0532f,0.4808f,0.8683f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

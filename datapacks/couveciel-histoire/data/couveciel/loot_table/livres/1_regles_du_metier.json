@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Les règles du métier"
+                },
+                "author": "Chef Coquillard",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Règle 1 : on ne prend jamais l'œuf du dessous.\n\nRègle 2 : surtout quand on est dessous."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Règle 3 : si ça crie au-dessus de toi, c'est trop tard pour la règle 4."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Règle 4 : regarder en l'air."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

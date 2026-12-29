@@ -1,0 +1,47 @@
+# Vide l'île de ses habitants, jusqu'à la prochaine réinitialisation.
+function couveciel:habitants/effacer
+scoreboard players set #p0 couveciel.etat 2
+scoreboard players set #p1 couveciel.etat 2
+scoreboard players set #p2 couveciel.etat 2
+scoreboard players set #p3 couveciel.etat 2
+scoreboard players set #p4 couveciel.etat 2
+scoreboard players set #p5 couveciel.etat 2
+scoreboard players set #p6 couveciel.etat 2
+scoreboard players set #p7 couveciel.etat 2
+scoreboard players set #p8 couveciel.etat 2
+scoreboard players set #p9 couveciel.etat 2
+scoreboard players set #p10 couveciel.etat 2
+scoreboard players set #p11 couveciel.etat 2
+scoreboard players set #p12 couveciel.etat 2
+scoreboard players set #p13 couveciel.etat 2
+scoreboard players set #p14 couveciel.etat 2
+scoreboard players set #p15 couveciel.etat 2
+scoreboard players set #p16 couveciel.etat 2
+scoreboard players set #p17 couveciel.etat 2
+scoreboard players set #p18 couveciel.etat 2
+scoreboard players set #p19 couveciel.etat 2
+scoreboard players set #p20 couveciel.etat 2
+scoreboard players set #p21 couveciel.etat 2
+scoreboard players set #p22 couveciel.etat 2
+scoreboard players set #p23 couveciel.etat 2
+scoreboard players set #p24 couveciel.etat 2
+scoreboard players set #p25 couveciel.etat 2
+scoreboard players set #p26 couveciel.etat 2
+scoreboard players set #p27 couveciel.etat 2
+scoreboard players set #p28 couveciel.etat 2
+scoreboard players set #p29 couveciel.etat 2
+scoreboard players set #p30 couveciel.etat 2
+scoreboard players set #p31 couveciel.etat 2
+scoreboard players set #p32 couveciel.etat 2
+scoreboard players set #p33 couveciel.etat 2
+scoreboard players set #p34 couveciel.etat 2
+scoreboard players set #p35 couveciel.etat 2
+scoreboard players set #p36 couveciel.etat 2
+scoreboard players set #p37 couveciel.etat 2
+scoreboard players set #p38 couveciel.etat 2
+scoreboard players set #p39 couveciel.etat 2
+scoreboard players set #p40 couveciel.etat 2
+scoreboard players set #p41 couveciel.etat 2
+scoreboard players set #p42 couveciel.etat 2
+scoreboard players set #p43 couveciel.etat 2
+tellraw @s {text:"Les habitants ont été retirés. « Faire revenir » les remet en place.",color:"yellow"}
